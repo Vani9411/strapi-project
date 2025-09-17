@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "films",
+  "info": {
+    "singularName": "film",
+    "pluralName": "films",
+    "displayName": "Film"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Film_Name": {
+      "type": "string"
+    },
+    "Film_description": {
+      "type": "text"
+    },
+    "Film_director": {
+      "type": "string"
+    },
+    "Release_year": {
+      "type": "integer"
+    },
+    "Film_poster": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

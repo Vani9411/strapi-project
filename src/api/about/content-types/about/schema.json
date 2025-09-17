@@ -1,0 +1,57 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About",
+    "description": "Write about yourself and the content you create"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "shared.media",
+        "shared.quote",
+        "shared.rich-text",
+        "shared.slider"
+      ]
+    },
+    "description": {
+      "type": "text"
+    },
+    "article_title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 50,
+      "required": true,
+      "unique": true
+    },
+    "article_descrripition": {
+      "type": "text"
+    },
+    "article_author": {
+      "type": "string"
+    },
+    "article_category": {
+      "type": "string"
+    },
+    "article_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

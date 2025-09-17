@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "category_restaurants",
+  "info": {
+    "singularName": "category-restaurant",
+    "pluralName": "category-restaurants",
+    "displayName": "category_restaurant"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "relation": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::restaurant.restaurant"
+    }
+  }
+}

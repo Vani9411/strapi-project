@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Films</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .film { border: 1px solid #ccc; padding: 10px; margin-bottom: 15px; }
+        img { max-width: 200px; display: block; margin-bottom: 10px; }
+        h2 { margin: 0 0 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Film List</h1>
+    <div id="films"></div>
+
+    <script>
+        // Replace this with your actual JSON response from Strapi
+        const response = {
+            "data":[
+                {
+                    "id":3,
+                    "attributes": {
+                        "Film Name": "SITARAMAM",
+                        "Film description": "Sita Ramam (Sita and Ram) is a 2022 Indian Telugu-language period romantic drama film...",
+                        "Film director": "Hanu Raghavapudi",
+                        "Release year": 2022,
+                        "File poster": {
+                            "url": "/uploads/default_image_19ecd35fa2.png"
+                        }
+                    }
+                }
+            ]
+        };
+
+        const filmsDiv = document.getElementById('films');
+
+        response.data.forEach(film => {
+            const filmDiv = document.createElement('div');
+            filmDiv.className = 'film';
+
+            filmDiv.innerHTML = `
+                <h2>${film.attributes["Film Name"]}</h2>
+                <img src="http://localhost:1337${film.attributes["File poster"].url}" alt="Poster">
+                <p><strong>Description:</strong> ${film.attributes["Film description"]}</p>
+                <p><strong>Director:</strong> ${film.attributes["Film director"]}</p>
+                <p><strong>Release Year:</strong> ${film.attributes["Release year"]}</p>
+            `;
+
+            filmsDiv.appendChild(filmDiv);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_text_blocks",
+  "info": {
+    "displayName": "Text_block"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}
